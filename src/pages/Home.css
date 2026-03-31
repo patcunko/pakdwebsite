@@ -12,7 +12,23 @@
   gap: 64px;
 }
 
-.hero__content { max-width: 520px; }
+.hero__inner--centered {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+}
+
+.hero__inner--centered .hero__sub,
+.hero__inner--centered .hero__actions {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero__inner--centered .hero__actions {
+  justify-content: center;
+}
+
+.hero__content { max-width: 620px; }
 
 .hero__title {
   font-size: clamp(2.4rem, 5vw, 3.6rem);

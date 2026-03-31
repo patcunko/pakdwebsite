@@ -1,4 +1,3 @@
-import logo from '../assets/pakd.png'
 import './Home.css'
 
 const features = [
@@ -24,7 +23,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="hero">
-        <div className="container hero__inner">
+        <div className="container hero__inner hero__inner--centered">
           <div className="hero__content">
             <span className="section-label">Travel Planning App</span>
             <h1 className="hero__title">
@@ -48,13 +47,6 @@ export default function Home() {
                 Download on App Store
               </a>
               <a href="/support" className="btn btn-outline">Learn More</a>
-            </div>
-          </div>
-          <div className="hero__visual">
-            <div className="hero__phone-mockup">
-              <img src={logo} alt="Pakd app" className="hero__app-icon" />
-              <p className="hero__app-label">Pakd</p>
-              <p className="hero__app-sub">Travel Planning</p>
             </div>
           </div>
         </div>
