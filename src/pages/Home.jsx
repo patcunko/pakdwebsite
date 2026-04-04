@@ -36,7 +36,7 @@ export default function Home() {
             </p>
             <div className="hero__actions">
               <a
-                href="https://apps.apple.com"
+                href="https://apps.apple.com/ca/app/pakd/id6761347362"
                 className="btn btn-primary"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -82,7 +82,7 @@ export default function Home() {
             <p className="cta-banner__sub">Download Pakd free on the App Store today.</p>
           </div>
           <a
-            href="https://apps.apple.com"
+            href="https://apps.apple.com/ca/app/pakd/id6761347362"
             className="btn btn-primary cta-banner__btn"
             target="_blank"
             rel="noopener noreferrer"

@@ -17,7 +17,7 @@ export default function Footer() {
         <nav className="footer__nav">
           <div className="footer__col">
             <h4>App</h4>
-            <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer">
+            <a href="https://apps.apple.com/ca/app/pakd/id6761347362" target="_blank" rel="noopener noreferrer">
               App Store
             </a>
           </div>

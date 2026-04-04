@@ -30,7 +30,7 @@ export default function Navbar() {
           <Link to="/support" className={pathname === '/support' ? 'active' : ''}>Support</Link>
           <Link to="/privacy" className={pathname === '/privacy' ? 'active' : ''}>Privacy</Link>
           <a
-            href="https://apps.apple.com"
+            href="https://apps.apple.com/ca/app/pakd/id6761347362"
             className="btn btn-primary navbar__cta"
             target="_blank"
             rel="noopener noreferrer"
